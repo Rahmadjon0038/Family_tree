@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "title": "Abdullayev Rahmadjon | Full-Stack Developer",
+    "description": "Modern portfolio of Abdullayev Rahmadjon, Full-Stack and Mobile App Developer."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "uz_latn": "Uzbek Latin",
+    "uz_cyrl": "Uzbek Cyrillic"
+  },
+  "hero": {
+    "intro": "Hi I'm Abdullayev Rahmadjon",
+    "title": "Full-Stack Developer",
+    "subtitle": "& Mobile App Developer",
+    "tagline": "I build scalable web and mobile applications",
+    "description": "Frontend & Backend developer building scalable web systems, mobile applications, and automation solutions.",
+    "contactButton": "Contact Me",
+    "projectsButton": "My Projects"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I develop production-ready digital products from idea to deployment. My work includes modern frontend interfaces, reliable backend APIs, mobile applications, and automation systems. I have built real-world platforms in education, testing, and business workflows with a focus on clean architecture, performance, and maintainability."
+  },
+  "skills": {
+    "title": "Skills",
+    "items": [
+      {
+        "category": "Frontend",
+        "values": ["React", "Tailwind CSS", "JavaScript"]
+      },
+      {
+        "category": "Backend",
+        "values": ["Node.js", "Express", "REST API"]
+      },
+      {
+        "category": "Database",
+        "values": ["MySQL", "SQLite", "Schema Design"]
+      },
+      {
+        "category": "Other",
+        "values": ["Mobile Development", "Telegram Bots", "Deployment", "Next.js"]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "live": "Live",
+    "github": "GitHub",
+    "items": [
+      {
+        "title": "IELTS Mock Exam System",
+        "description": "Online testing platform with a real-time exam experience and a Node.js-powered backend.",
+        "stack": ["Next.js", "Node.js", "MySQL"]
+      },
+      {
+        "title": "Animal.uz Website",
+        "description": "Informational platform with a clean structure and fully responsive design.",
+        "stack": ["React", "Tailwind", "Responsive UI"]
+      },
+      {
+        "title": "Oilago.uz Mobile App",
+        "description": "Android and iOS mobile app with API integrations and practical user flows.",
+        "stack": ["React Native", "REST API", "Mobile UI"]
+      },
+      {
+        "title": "Avtotest Web App",
+        "description": "Interactive driving test web system focused on clear UX and fast performance.",
+        "stack": ["JavaScript", "Node.js", "Testing UI"]
+      },
+      {
+        "title": "LMS System",
+        "description": "Full education automation system with admin dashboard and user management.",
+        "stack": ["Full-Stack", "Dashboard", "Automation"]
+      }
+    ]
+  },
+  "services": {
+    "title": "Services",
+    "items": [
+      {
+        "title": "Landing Page Development",
+        "price": "From $200"
+      },
+      {
+        "title": "Full-Stack Web Apps",
+        "price": "From $1200"
+      },
+      {
+        "title": "Mobile App Development",
+        "price": "From $1500"
+      },
+      {
+        "title": "Telegram Bot Development",
+        "price": "From $300"
+      },
+      {
+        "title": "API Development",
+        "price": "From $500"
+      },
+      {
+        "title": "Deployment",
+        "price": "From $150"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's work together",
+    "description": "Tell me about your project and I will get back to you soon.",
+    "telegram": "@Rahmadjonn",
+    "phone": "+998972120038",
+    "address": "Namangan, Turaqo'rg'on district, Kuymazor MFY",
+    "email": "Email: your.email@example.com",
+    "name": "Your Name",
+    "message": "Your Message",
+    "send": "Send Message",
+    "telegramLabel": "Telegram",
+    "phoneLabel": "Phone",
+    "addressLabel": "Address"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "social": "Social links"
+  }
+}

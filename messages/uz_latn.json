@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "title": "Abdullayev Rahmadjon | Full-Stack Dasturchi",
+    "description": "Abdullayev Rahmadjonning zamonaviy portfolio sayti, Full-Stack va Mobile App dasturchi."
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Men haqimda",
+    "services": "Xizmatlar",
+    "projects": "Loyihalar",
+    "contact": "Aloqa"
+  },
+  "language": {
+    "label": "Til",
+    "en": "Inglizcha",
+    "uz_latn": "O'zbek lotin",
+    "uz_cyrl": "O'zbek kirill"
+  },
+  "hero": {
+    "intro": "Salom, men Abdullayev Rahmadjon",
+    "title": "Full-Stack Dasturchi",
+    "subtitle": "va Mobile App Dasturchi",
+    "tagline": "Men masshtablanadigan web va mobil ilovalar yarataman",
+    "description": "Frontend va backend yo'nalishida masshtablanadigan web tizimlar, mobil ilovalar hamda avtomatlashtirish yechimlarini ishlab chiqaman.",
+    "contactButton": "Bog'lanish",
+    "projectsButton": "Loyihalarim"
+  },
+  "about": {
+    "title": "Men haqimda",
+    "description": "Men g'oyadan boshlab deploygacha bo'lgan bosqichlarda ishlab, real ishlaydigan raqamli mahsulotlar yarataman. Tajribam zamonaviy frontend interfeyslar, ishonchli backend API lar, mobil ilovalar va avtomatlashtirish tizimlarini o'z ichiga oladi. Ta'lim, test va biznes jarayonlari uchun real loyihalar qilganman, asosiy e'tiborim toza arxitektura, unumdorlik va barqarorlikka qaratilgan."
+  },
+  "skills": {
+    "title": "Ko'nikmalar",
+    "items": [
+      {
+        "category": "Frontend",
+        "values": ["React", "Tailwind CSS", "JavaScript"]
+      },
+      {
+        "category": "Backend",
+        "values": ["Node.js", "Express", "REST API"]
+      },
+      {
+        "category": "Ma'lumotlar bazasi",
+        "values": ["MySQL", "SQLite", "Sxema dizayni"]
+      },
+      {
+        "category": "Boshqa",
+        "values": ["Mobil dasturlash", "Telegram botlar", "Deployment", "Next.js"]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Loyihalar",
+    "live": "Jonli",
+    "github": "GitHub",
+    "items": [
+      {
+        "title": "IELTS Mock Exam System",
+        "description": "Onlayn test platformasi, real vaqtga yaqin imtihon tajribasi va Node.js backend bilan.",
+        "stack": ["Next.js", "Node.js", "MySQL"]
+      },
+      {
+        "title": "Animal.uz Website",
+        "description": "Ma'lumot beruvchi platforma, toza tuzilma va to'liq moslashuvchan dizayn bilan.",
+        "stack": ["React", "Tailwind", "Responsive UI"]
+      },
+      {
+        "title": "Oilago.uz Mobile App",
+        "description": "Android va iOS uchun mobil ilova, API integratsiya va qulay foydalanuvchi oqimlari bilan.",
+        "stack": ["React Native", "REST API", "Mobile UI"]
+      },
+      {
+        "title": "Avtotest Web App",
+        "description": "Haydovchilik testlari uchun interaktiv web tizim, aniq UX va yuqori tezlikka yo'naltirilgan.",
+        "stack": ["JavaScript", "Node.js", "Testing UI"]
+      },
+      {
+        "title": "LMS System",
+        "description": "To'liq ta'lim avtomatlashtirish tizimi, admin panel va foydalanuvchi boshqaruvi bilan.",
+        "stack": ["Full-Stack", "Dashboard", "Automation"]
+      }
+    ]
+  },
+  "services": {
+    "title": "Xizmatlar",
+    "items": [
+      {
+        "title": "Landing Page yaratish",
+        "price": "$200 dan"
+      },
+      {
+        "title": "Full-Stack Web ilovalar",
+        "price": "$1200 dan"
+      },
+      {
+        "title": "Mobil ilova yaratish",
+        "price": "$1500 dan"
+      },
+      {
+        "title": "Telegram bot yaratish",
+        "price": "$300 dan"
+      },
+      {
+        "title": "API ishlab chiqish",
+        "price": "$500 dan"
+      },
+      {
+        "title": "Deployment",
+        "price": "$150 dan"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Bog'lanish",
+    "description": "Quyidagi ma'lumotlar orqali bog'lanishingiz mumkin.",
+    "telegram": "@Rahmadjonn",
+    "phone": "+998972120038",
+    "address": "Namangan, To'raqo'rg'on tumani, Kuymazor MFY",
+    "name": "Ismingiz",
+    "message": "Xabaringiz",
+    "send": "Xabar yuborish",
+    "telegramLabel": "Telegram",
+    "phoneLabel": "Telefon",
+    "addressLabel": "Manzil"
+  },
+  "footer": {
+    "rights": "Barcha huquqlar himoyalangan.",
+    "social": "Ijtimoiy havolalar"
+  }
+}

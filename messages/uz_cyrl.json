@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "title": "Абдуллаев Раҳмаджон | Full-Stack Дастурчи",
+    "description": "Абдуллаев Раҳмаджоннинг замонавий портфолио сайти, Full-Stack ва Mobile App дастурчи."
+  },
+  "nav": {
+    "home": "Бош саҳифа",
+    "about": "Мен ҳақимда",
+    "services": "Хизматлар",
+    "projects": "Лойиҳалар",
+    "contact": "Алоқа"
+  },
+  "language": {
+    "label": "Тил",
+    "en": "Инглизча",
+    "uz_latn": "Ўзбек лотин",
+    "uz_cyrl": "Ўзбек кирилл"
+  },
+  "hero": {
+    "intro": "Салом, мен Абдуллаев Раҳмаджон",
+    "title": "Full-Stack Дастурчи",
+    "subtitle": "ва Mobile App Дастурчи",
+    "tagline": "Мен масштабланадиган web ва мобил иловалар яратаман",
+    "description": "Frontend ва backend йўналишида масштабланадиган web тизимлар, мобил иловалар ҳамда автоматлаштириш ечимларини ишлаб чиқаман.",
+    "contactButton": "Боғланиш",
+    "projectsButton": "Лойиҳаларим"
+  },
+  "about": {
+    "title": "Мен ҳақимда",
+    "description": "Мен ғоядан бошлаб deployгача бўлган босқичларда ишлаб, реал ишлайдиган рақамли маҳсулотлар яратаман. Тажрибам замонавий frontend интерфейслар, ишончли backend API лар, мобил иловалар ва автоматлаштириш тизимларини ўз ичига олади. Таълим, тест ва бизнес жараёнлари учун реал лойиҳалар қилганман, асосий эътиборим тоза архитектура, унумдорлик ва барқарорликка қаратилган."
+  },
+  "skills": {
+    "title": "Кўникмалар",
+    "items": [
+      {
+        "category": "Frontend",
+        "values": [
+          "React",
+          "Tailwind CSS",
+          "JavaScript"
+        ]
+      },
+      {
+        "category": "Backend",
+        "values": [
+          "Node.js",
+          "Express",
+          "REST API"
+        ]
+      },
+      {
+        "category": "Маълумотлар базаси",
+        "values": [
+          "MySQL",
+          "SQLite",
+          "Схема дизайни"
+        ]
+      },
+      {
+        "category": "Бошқа",
+        "values": [
+          "Мобил дастурлаш",
+          "Telegram ботлар",
+          "Deployment",
+          "Next.js"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Лойиҳалар",
+    "live": "Жонли",
+    "github": "GitHub",
+    "items": [
+      {
+        "title": "IELTS Mock Exam System",
+        "description": "Онлайн тест платформаси, реал вақтга яқин имтиҳон тажрибаси ва Node.js backend билан.",
+        "stack": [
+          "Next.js",
+          "Node.js",
+          "MySQL"
+        ]
+      },
+      {
+        "title": "Animal.uz Website",
+        "description": "Маълумот берувчи платформа, тоза тузилма ва тўлиқ мослашувчан дизайн билан.",
+        "stack": [
+          "React",
+          "Tailwind",
+          "Responsive UI"
+        ]
+      },
+      {
+        "title": "Oilago.uz Mobile App",
+        "description": "Android ва iOS учун мобил илова, API интеграция ва қулай фойдаланувчи оқимлари билан.",
+        "stack": [
+          "React Native",
+          "REST API",
+          "Mobile UI"
+        ]
+      },
+      {
+        "title": "Avtotest Web App",
+        "description": "Ҳайдовчилик тестлари учун интерактив web тизим, аниқ UX ва юқори тезликка йўналтирилган.",
+        "stack": [
+          "JavaScript",
+          "Node.js",
+          "Testing UI"
+        ]
+      },
+      {
+        "title": "LMS System",
+        "description": "Тўлиқ таълим автоматлаштириш тизими, admin panel ва фойдаланувчи бошқаруви билан.",
+        "stack": [
+          "Full-Stack",
+          "Dashboard",
+          "Automation"
+        ]
+      }
+    ]
+  },
+  "services": {
+    "title": "Хизматлар",
+    "items": [
+      {
+        "title": "Landing Page яратиш",
+        "price": "$200 дан"
+      },
+      {
+        "title": "Full-Stack Web иловалар",
+        "price": "$1200 дан"
+      },
+      {
+        "title": "Мобил илова яратиш",
+        "price": "$1500 дан"
+      },
+      {
+        "title": "Telegram бот яратиш",
+        "price": "$300 дан"
+      },
+      {
+        "title": "API ишлаб чиқиш",
+        "price": "$500 дан"
+      },
+      {
+        "title": "Deployment",
+        "price": "$150 дан"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Келинг, бирга ишлаймиз",
+    "description": "Лойиҳангиз ҳақида ёзинг, тез орада сизга жавоб бераман.",
+    "telegram": "@Rahmadjonn",
+    "phone": "+998972120038",
+    "address": "Наманган, Тўрақўрғон тумани, Куймазор МФЙ",
+    "email": "Email: your.email@example.com",
+    "name": "Исмингиз",
+    "message": "Хабарингиз",
+    "send": "Хабар юбориш",
+    "telegramLabel": "Telegram",
+    "phoneLabel": "Телефон",
+    "addressLabel": "Манзил"
+  },
+  "footer": {
+    "rights": "Барча ҳуқуқлар ҳимояланган.",
+    "social": "Ижтимоий ҳаволалар"
+  }
+}
