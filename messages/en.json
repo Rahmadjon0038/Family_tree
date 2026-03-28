@@ -7,6 +7,7 @@
     "home": "Home",
     "about": "About",
     "services": "Services",
+    "skills": "Skills",
     "projects": "Projects",
     "contact": "Contact"
   },
@@ -22,8 +23,8 @@
     "subtitle": "& Mobile App Developer",
     "tagline": "I build scalable web and mobile applications",
     "description": "Frontend & Backend developer building scalable web systems, mobile applications, and automation solutions.",
-    "contactButton": "Contact Me",
-    "projectsButton": "My Projects"
+    "contactButton": "Projects",
+    "projectsButton": "Skills"
   },
   "about": {
     "title": "About Me",

@@ -7,6 +7,7 @@
     "home": "Bosh sahifa",
     "about": "Men haqimda",
     "services": "Xizmatlar",
+    "skills": "Ko'nikmalar",
     "projects": "Loyihalar",
     "contact": "Aloqa"
   },
@@ -22,8 +23,8 @@
     "subtitle": "va Mobile App Dasturchi",
     "tagline": "Men masshtablanadigan web va mobil ilovalar yarataman",
     "description": "Frontend va backend yo'nalishida masshtablanadigan web tizimlar, mobil ilovalar hamda avtomatlashtirish yechimlarini ishlab chiqaman.",
-    "contactButton": "Bog'lanish",
-    "projectsButton": "Loyihalarim"
+    "contactButton": "Loyihalar",
+    "projectsButton": "Ko'nikmalar"
   },
   "about": {
     "title": "Men haqimda",

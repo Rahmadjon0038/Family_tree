@@ -14,10 +14,10 @@ export default function Services() {
           {t.services.items.map((service) => (
             <article
               key={service.title}
-              className="rounded-2xl border border-[var(--border-soft)] bg-[var(--panel)] p-6 backdrop-blur transition duration-300 hover:-translate-y-1 hover:shadow-[0_0_28px_rgba(99,102,241,0.4)]"
+              className="rounded-2xl border border-[var(--border-soft)] bg-[var(--panel)] p-6 shadow-sm transition-colors duration-200 hover:border-[var(--text-soft)]"
             >
               <h3 className="text-lg font-semibold text-[var(--text)]">{service.title}</h3>
-              <p className="mt-2 text-sm text-[var(--accent-cyan-text)]">{service.price}</p>
+              <p className="mt-2 text-sm text-[var(--text-soft)]">{service.price}</p>
             </article>
           ))}
         </div>

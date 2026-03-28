@@ -7,6 +7,7 @@
     "home": "Бош саҳифа",
     "about": "Мен ҳақимда",
     "services": "Хизматлар",
+    "skills": "Кўникмалар",
     "projects": "Лойиҳалар",
     "contact": "Алоқа"
   },
@@ -22,8 +23,8 @@
     "subtitle": "ва Mobile App Дастурчи",
     "tagline": "Мен масштабланадиган web ва мобил иловалар яратаман",
     "description": "Frontend ва backend йўналишида масштабланадиган web тизимлар, мобил иловалар ҳамда автоматлаштириш ечимларини ишлаб чиқаман.",
-    "contactButton": "Боғланиш",
-    "projectsButton": "Лойиҳаларим"
+    "contactButton": "Лойиҳалар",
+    "projectsButton": "Кўникмалар"
   },
   "about": {
     "title": "Мен ҳақимда",

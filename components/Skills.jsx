@@ -10,26 +10,20 @@ export default function Skills() {
     <section id="skills" className="section-wrap">
       <div className="container-wrap">
         <SectionTitle>{t.skills.title}</SectionTitle>
-        <div className="grid gap-4 sm:grid-cols-2 sm:gap-5">
+        <ul className="mx-auto max-w-3xl divide-y divide-[var(--border-soft)] rounded-2xl border border-[var(--border-soft)] bg-[var(--panel)]">
           {t.skills.items.map((skill) => (
-            <article
-              key={skill.category}
-              className="rounded-xl border border-[var(--border-soft)] bg-[var(--panel)] p-4 shadow-[0_10px_30px_-20px_rgba(99,102,241,0.75)] backdrop-blur transition duration-300 hover:-translate-y-1 hover:shadow-[0_0_30px_rgba(34,211,238,0.4)] sm:rounded-2xl sm:p-6"
-            >
-              <h3 className="text-base font-semibold text-[var(--text)] sm:text-lg">{skill.category}</h3>
-              <div className="mt-3 flex flex-wrap gap-2 sm:mt-4">
-                {skill.values.map((value) => (
-                  <span
-                    key={value}
-                    className="rounded-lg border border-cyan-300/30 bg-[var(--chip-bg)] px-2.5 py-1 text-[11px] text-[var(--chip-text)] sm:rounded-full sm:px-3 sm:text-xs"
-                  >
-                    {value}
-                  </span>
-                ))}
+            <li key={skill.category} className="px-4 py-4 sm:px-6 sm:py-5">
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                <span className="text-sm font-semibold text-[var(--text)] sm:text-base">
+                  {skill.category}
+                </span>
+                <div className="text-sm text-[var(--text-soft)]">
+                  {skill.values.join(" • ")}
+                </div>
               </div>
-            </article>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   );

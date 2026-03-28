@@ -14,9 +14,9 @@ export default function Projects() {
           {t.projects.items.map((project) => (
             <article
               key={project.title}
-              className="group rounded-xl border border-[var(--border-soft)] bg-[var(--panel)] p-4 shadow-[0_16px_36px_-24px_rgba(99,102,241,0.8)] backdrop-blur transition duration-300 hover:-translate-y-1 sm:rounded-2xl sm:p-5 sm:hover:-translate-y-2 hover:shadow-[0_0_36px_rgba(34,211,238,0.4)]"
+              className="group rounded-xl border border-[var(--border-soft)] bg-[var(--panel)] p-4 shadow-sm transition-colors duration-200 hover:border-[var(--text-soft)] sm:rounded-2xl sm:p-5"
             >
-              <div className="mb-3 flex h-32 items-center justify-center rounded-lg border border-[var(--border-soft)] bg-gradient-to-br from-indigo-500/20 to-cyan-400/20 sm:mb-4 sm:h-40 sm:rounded-xl">
+              <div className="mb-3 flex h-32 items-center justify-center rounded-lg border border-[var(--border-soft)] bg-[var(--panel-strong)] sm:mb-4 sm:h-40 sm:rounded-xl">
                 <span className="text-xs text-[var(--text-soft)] sm:text-sm">Project Preview</span>
               </div>
 
@@ -27,7 +27,7 @@ export default function Projects() {
                 {project.stack.map((tech) => (
                   <span
                     key={tech}
-                    className="rounded-lg bg-indigo-500/15 px-2.5 py-1 text-[11px] text-[var(--accent-indigo-text)] sm:rounded-full sm:px-3 sm:text-xs"
+                    className="rounded-lg border border-[var(--border-soft)] bg-[var(--chip-bg)] px-2.5 py-1 text-[11px] text-[var(--chip-text)] sm:rounded-full sm:px-3 sm:text-xs"
                   >
                     {tech}
                   </span>
@@ -37,13 +37,13 @@ export default function Projects() {
               <div className="mt-4 flex gap-2 sm:mt-5 sm:gap-3">
                 <a
                   href="#"
-                  className="rounded-lg border border-cyan-300/35 px-3 py-1.5 text-xs font-semibold text-[var(--accent-cyan-text)] transition hover:shadow-[0_0_16px_rgba(34,211,238,0.45)] sm:rounded-full sm:px-4 sm:py-2"
+                  className="rounded-lg border border-[var(--border-soft)] px-3 py-1.5 text-xs font-semibold text-[var(--text-soft)] transition-colors duration-200 hover:text-[var(--text)] sm:rounded-full sm:px-4 sm:py-2"
                 >
                   {t.projects.live}
                 </a>
                 <a
                   href="#"
-                  className="rounded-lg border border-indigo-300/30 px-3 py-1.5 text-xs font-semibold text-[var(--accent-indigo-text)] transition hover:shadow-[0_0_16px_rgba(99,102,241,0.5)] sm:rounded-full sm:px-4 sm:py-2"
+                  className="rounded-lg border border-[var(--border-soft)] px-3 py-1.5 text-xs font-semibold text-[var(--text-soft)] transition-colors duration-200 hover:text-[var(--text)] sm:rounded-full sm:px-4 sm:py-2"
                 >
                   {t.projects.github}
                 </a>
