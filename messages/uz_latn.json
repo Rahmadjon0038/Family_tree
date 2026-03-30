@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Abdullayev Rahmadjon | Full-Stack Dasturchi",
-    "description": "Abdullayev Rahmadjonning zamonaviy portfolio sayti, Full-Stack va Mobile App dasturchi."
+    "title": "Abdullayev Rahmadjon | Web Dasturchi",
+    "description": "Abdullayev Rahmadjonning zamonaviy portfolio sayti, web va mobil ilovalar dasturchisi."
   },
   "nav": {
     "home": "Bosh sahifa",
@@ -18,11 +18,11 @@
     "uz_cyrl": "O'zbek kirill"
   },
   "hero": {
-    "intro": "Salom, men Abdullayev Rahmadjon",
-    "title": "Full-Stack Dasturchi",
-    "subtitle": "va Mobile App Dasturchi",
-    "tagline": "Men masshtablanadigan web va mobil ilovalar yarataman",
-    "description": "Frontend va backend yo'nalishida masshtablanadigan web tizimlar, mobil ilovalar hamda avtomatlashtirish yechimlarini ishlab chiqaman.",
+    "name": "ABDULLAYEV RAHMADJON",
+    "role": "Web dasturchi",
+    "subtitle": "Mobile App va API integratsiya",
+    "tagline": "Men web va mobil ilovalarni yarataman",
+    "description": "Frontend, backend va mobil yo'nalishlarda ishlayman. API integratsiya, qulay UX va barqaror arxitektura bilan yechimlar qilaman.",
     "contactButton": "Loyihalar",
     "projectsButton": "Ko'nikmalar"
   },
@@ -31,23 +31,28 @@
     "description": "Men g'oyadan boshlab deploygacha bo'lgan bosqichlarda ishlab, real ishlaydigan raqamli mahsulotlar yarataman. Tajribam zamonaviy frontend interfeyslar, ishonchli backend API lar, mobil ilovalar va avtomatlashtirish tizimlarini o'z ichiga oladi. Ta'lim, test va biznes jarayonlari uchun real loyihalar qilganman, asosiy e'tiborim toza arxitektura, unumdorlik va barqarorlikka qaratilgan."
   },
   "skills": {
-    "title": "Ko'nikmalar",
+    "title": "Stack",
+    "kicker": "STACK",
     "items": [
       {
-        "category": "Frontend",
-        "values": ["React", "Tailwind CSS", "JavaScript"]
+        "category": "Frontend (Web)",
+        "description": "Zamonaviy UI/UX, tezlik va moslashuvchan dizayn.",
+        "values": ["JavaScript (ES6)", "Next.js", "React.js", "Tailwind CSS", "Vite"]
       },
       {
         "category": "Backend",
-        "values": ["Node.js", "Express", "REST API"]
+        "description": "Server logikasi va ishonchli APIlar.",
+        "values": ["Node.js", "Express.js", "REST API"]
       },
       {
-        "category": "Ma'lumotlar bazasi",
-        "values": ["MySQL", "SQLite", "Sxema dizayni"]
+        "category": "Mobile",
+        "description": "Android/iOS uchun mobil ilovalar va integratsiya.",
+        "values": ["React Native", "Expo", "API integratsiya"]
       },
       {
-        "category": "Boshqa",
-        "values": ["Mobil dasturlash", "Telegram botlar", "Deployment", "Next.js"]
+        "category": "Tools & DevOps",
+        "description": "Ish jarayonini tezlashtiruvchi vositalar.",
+        "values": ["Docker", "PM2", "Git / GitHub", "Linux (Ubuntu)"]
       }
     ]
   },
@@ -57,29 +62,60 @@
     "github": "GitHub",
     "items": [
       {
+        "title": "CRM (Ta'lim markazi)",
+        "description": "O'quv markazi ishini to'liq avtomatlashtiradi: davomat, to'lovlar, talabalar ro'yxati, xarajatlar va resurslar bo'limlari. Rolelar (admin, super admin, teacher, student) backend tomonidan himoyalangan.",
+        "image": "/loyiha1.png",
+        "stack": ["Web", "Admin panel", "Role-based", "Payments", "Reports"],
+        "links": [
+          {
+            "label": "Loyihani ko'rish",
+            "href": "https://taraqqiyot-teaching-center.uz/login"
+          }
+        ]
+      },
+      {
+        "title": "Animall.uz",
+        "description": "Hayvonlarni sotish/sotib olish uchun web va mobil platforma. E'lonlar pullik, Click/Payme integratsiya qilingan. Login, register, parol tiklashda SMS xizmati ulangan, chat orqali yozish mumkin.",
+        "image": "/loyiha2.png",
+        "stack": ["Web", "Mobile", "Chat", "Payments", "SMS"],
+        "links": [
+          {
+            "label": "Loyihani ko'rish",
+            "href": "https://animall.uz/"
+          },
+          {
+            "label": "Appni yuklab olish",
+            "href": "https://play.google.com/store/apps/details?id=uz.animall.app"
+          }
+        ]
+      },
+      {
+        "title": "Oilago.uz",
+        "description": "Turmush qurish uchun jiddiy niyatdagi foydalanuvchilar platformasi. Anonim/ochiq ma'lumotlar himoyalangan, real-time chat bor. Vakansiya joylash pullik (Click/Payme), SMS xizmati ulangan, admin panel mavjud.",
+        "image": "/loyiha3.png",
+        "stack": ["Web", "Mobile", "Realtime chat", "Payments", "SMS"],
+        "links": [
+          {
+            "label": "Loyihani ko'rish",
+            "href": "https://oilago.uz/"
+          },
+          {
+            "label": "Appni yuklab olish",
+            "href": "https://play.google.com/store/apps/details?id=uz.oilago.app"
+          }
+        ]
+      },
+      {
         "title": "IELTS Mock Exam System",
-        "description": "Onlayn test platformasi, real vaqtga yaqin imtihon tajribasi va Node.js backend bilan.",
-        "stack": ["Next.js", "Node.js", "MySQL"]
-      },
-      {
-        "title": "Animal.uz Website",
-        "description": "Ma'lumot beruvchi platforma, toza tuzilma va to'liq moslashuvchan dizayn bilan.",
-        "stack": ["React", "Tailwind", "Responsive UI"]
-      },
-      {
-        "title": "Oilago.uz Mobile App",
-        "description": "Android va iOS uchun mobil ilova, API integratsiya va qulay foydalanuvchi oqimlari bilan.",
-        "stack": ["React Native", "REST API", "Mobile UI"]
-      },
-      {
-        "title": "Avtotest Web App",
-        "description": "Haydovchilik testlari uchun interaktiv web tizim, aniq UX va yuqori tezlikka yo'naltirilgan.",
-        "stack": ["JavaScript", "Node.js", "Testing UI"]
-      },
-      {
-        "title": "LMS System",
-        "description": "To'liq ta'lim avtomatlashtirish tizimi, admin panel va foydalanuvchi boshqaruvi bilan.",
-        "stack": ["Full-Stack", "Dashboard", "Automation"]
+        "description": "IELTS mock imtihon tizimi: listening, reading, writing, speaking bo'limlari va timerlar. Admin oyma-oy imtihon yaratadi, o'qituvchilar start bosgach testlar ochiladi, natijalar teacherlarga boradi va kabinetda ko'rinadi.",
+        "image": "/loyiha4.png",
+        "stack": ["IELTS", "Timers", "Admin panel", "Results", "Testing"],
+        "links": [
+          {
+            "label": "Loyihani ko'rish",
+            "href": "https://ielts.astrocoder.uz/"
+          }
+        ]
       }
     ]
   },

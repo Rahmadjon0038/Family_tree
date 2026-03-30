@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Abdullayev Rahmadjon | Full-Stack Developer",
-    "description": "Modern portfolio of Abdullayev Rahmadjon, Full-Stack and Mobile App Developer."
+    "title": "Abdullayev Rahmadjon | Web Developer",
+    "description": "Modern portfolio of Abdullayev Rahmadjon, web and mobile app developer."
   },
   "nav": {
     "home": "Home",
@@ -18,11 +18,11 @@
     "uz_cyrl": "Uzbek Cyrillic"
   },
   "hero": {
-    "intro": "Hi I'm Abdullayev Rahmadjon",
-    "title": "Full-Stack Developer",
-    "subtitle": "& Mobile App Developer",
-    "tagline": "I build scalable web and mobile applications",
-    "description": "Frontend & Backend developer building scalable web systems, mobile applications, and automation solutions.",
+    "name": "ABDULLAYEV RAHMADJON",
+    "role": "Web Developer",
+    "subtitle": "Mobile App & API Integrations",
+    "tagline": "I build web and mobile applications",
+    "description": "I work across frontend, backend, and mobile. I deliver API integrations, solid UX, and reliable architecture.",
     "contactButton": "Projects",
     "projectsButton": "Skills"
   },
@@ -31,23 +31,28 @@
     "description": "I develop production-ready digital products from idea to deployment. My work includes modern frontend interfaces, reliable backend APIs, mobile applications, and automation systems. I have built real-world platforms in education, testing, and business workflows with a focus on clean architecture, performance, and maintainability."
   },
   "skills": {
-    "title": "Skills",
+    "title": "Stack",
+    "kicker": "STACK",
     "items": [
       {
-        "category": "Frontend",
-        "values": ["React", "Tailwind CSS", "JavaScript"]
+        "category": "Frontend (Web)",
+        "description": "Modern UI/UX, performance, and responsive design.",
+        "values": ["JavaScript (ES6)", "Next.js", "React.js", "Tailwind CSS", "Vite"]
       },
       {
         "category": "Backend",
-        "values": ["Node.js", "Express", "REST API"]
+        "description": "Server logic and reliable APIs.",
+        "values": ["Node.js", "Express.js", "REST API"]
       },
       {
-        "category": "Database",
-        "values": ["MySQL", "SQLite", "Schema Design"]
+        "category": "Mobile",
+        "description": "Android/iOS apps and integrations.",
+        "values": ["React Native", "Expo", "API integrations"]
       },
       {
-        "category": "Other",
-        "values": ["Mobile Development", "Telegram Bots", "Deployment", "Next.js"]
+        "category": "Tools & DevOps",
+        "description": "Workflow and deployment tools.",
+        "values": ["Docker", "PM2", "Git / GitHub", "Linux (Ubuntu)"]
       }
     ]
   },
@@ -57,29 +62,60 @@
     "github": "GitHub",
     "items": [
       {
+        "title": "CRM (Education Center)",
+        "description": "Automates an education center end-to-end: attendance, payments, student list, expenses, and resources. Roles (admin, super admin, teacher, student) are protected on the backend.",
+        "image": "/loyiha1.png",
+        "stack": ["Web", "Admin panel", "Role-based", "Payments", "Reports"],
+        "links": [
+          {
+            "label": "View project",
+            "href": "https://taraqqiyot-teaching-center.uz/login"
+          }
+        ]
+      },
+      {
+        "title": "Animall.uz",
+        "description": "Web and mobile marketplace for buying/selling animals. Paid listings with Click/Payme, SMS for login/register/password reset, and chat between buyers and sellers.",
+        "image": "/loyiha2.png",
+        "stack": ["Web", "Mobile", "Chat", "Payments", "SMS"],
+        "links": [
+          {
+            "label": "View project",
+            "href": "https://animall.uz/"
+          },
+          {
+            "label": "Download app",
+            "href": "https://play.google.com/store/apps/details?id=uz.animall.app"
+          }
+        ]
+      },
+      {
+        "title": "Oilago.uz",
+        "description": "Platform for serious matchmaking with protected personal data and real-time chat. Paid vacancy posts via Click/Payme, SMS service, and an admin panel.",
+        "image": "/loyiha3.png",
+        "stack": ["Web", "Mobile", "Realtime chat", "Payments", "SMS"],
+        "links": [
+          {
+            "label": "View project",
+            "href": "https://oilago.uz/"
+          },
+          {
+            "label": "Download app",
+            "href": "https://play.google.com/store/apps/details?id=uz.oilago.app"
+          }
+        ]
+      },
+      {
         "title": "IELTS Mock Exam System",
-        "description": "Online testing platform with a real-time exam experience and a Node.js-powered backend.",
-        "stack": ["Next.js", "Node.js", "MySQL"]
-      },
-      {
-        "title": "Animal.uz Website",
-        "description": "Informational platform with a clean structure and fully responsive design.",
-        "stack": ["React", "Tailwind", "Responsive UI"]
-      },
-      {
-        "title": "Oilago.uz Mobile App",
-        "description": "Android and iOS mobile app with API integrations and practical user flows.",
-        "stack": ["React Native", "REST API", "Mobile UI"]
-      },
-      {
-        "title": "Avtotest Web App",
-        "description": "Interactive driving test web system focused on clear UX and fast performance.",
-        "stack": ["JavaScript", "Node.js", "Testing UI"]
-      },
-      {
-        "title": "LMS System",
-        "description": "Full education automation system with admin dashboard and user management.",
-        "stack": ["Full-Stack", "Dashboard", "Automation"]
+        "description": "IELTS mock exam platform with listening, reading, writing, speaking and timers. Admin creates monthly exams; students start tests on PCs, results go to teachers and appear in student dashboards.",
+        "image": "/loyiha4.png",
+        "stack": ["IELTS", "Timers", "Admin panel", "Results", "Testing"],
+        "links": [
+          {
+            "label": "View project",
+            "href": "https://ielts.astrocoder.uz/"
+          }
+        ]
       }
     ]
   },

@@ -14,6 +14,8 @@
   --chip-text: #e5e7eb;
   --accent-cyan-text: #c4cfde;
   --accent-indigo-text: #c4cfde;
+  --accent: #38bdf8;
+  --accent-strong: #0ea5e9;
 }
 
 :root[data-theme="light"] {
@@ -30,6 +32,8 @@
   --chip-text: #334155;
   --accent-cyan-text: #334155;
   --accent-indigo-text: #334155;
+  --accent: #2563eb;
+  --accent-strong: #1d4ed8;
 }
 
 @theme inline {
