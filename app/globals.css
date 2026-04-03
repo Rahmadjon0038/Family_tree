@@ -9,6 +9,9 @@
   --card-bg: #ffffff;
   --card-title: #0f2f24;
   --card-muted: #4b6b60;
+  --canvas-bg: rgba(255, 255, 255, 0.96);
+  --canvas-grid-light: rgba(16, 65, 48, 0.08);
+  --canvas-grid-strong: rgba(16, 65, 48, 0.18);
 }
 
 body {
@@ -19,6 +22,92 @@ body {
   background-color: #f1f6f4;
   background-image: radial-gradient(circle at 1px 1px, rgba(10, 36, 27, 0.14) 1px, transparent 0);
   background-size: 20px 20px;
+}
+
+.dark body {
+  background-color: #0b1110;
+  background-image: radial-gradient(circle at 1px 1px, rgba(200, 240, 220, 0.08) 1px, transparent 0);
+  background-size: 20px 20px;
+  color: #e6f2ec;
+}
+
+.dark {
+  --tree-line: #7cc49d;
+  --tree-leaf: #1d3a2d;
+  --tree-bark: #3f6b55;
+  --tree-border: rgba(120, 196, 157, 0.35);
+  --tree-shadow: rgba(0, 0, 0, 0.6);
+  --card-bg: #121d1a;
+  --card-title: #e6f2ec;
+  --card-muted: #9ec4b0;
+  --canvas-bg: rgba(15, 23, 21, 0.96);
+  --canvas-grid-light: rgba(130, 196, 160, 0.12);
+  --canvas-grid-strong: rgba(130, 196, 160, 0.26);
+}
+
+.dark header {
+  background-color: rgba(12, 18, 16, 0.9);
+  border-color: rgba(124, 196, 157, 0.2);
+}
+
+.dark .ring-1 {
+  --tw-ring-color: rgba(124, 196, 157, 0.2);
+}
+
+.dark .bg-white {
+  background-color: #0f1715;
+}
+
+.dark .canvas-shell {
+  background-color: #0f1715;
+}
+
+.dark .text-slate-900 {
+  color: #e6f2ec;
+}
+
+.dark .text-slate-600,
+.dark .text-slate-500,
+.dark .text-slate-400 {
+  color: #9ec4b0;
+}
+
+.dark .canvas-area {
+  border-color: rgba(124, 196, 157, 0.25);
+}
+
+.dark .tree-card {
+  background: var(--card-bg);
+  border-color: rgba(124, 196, 157, 0.35);
+  box-shadow: 0 20px 40px -28px rgba(0, 0, 0, 0.7);
+}
+
+.dark .tree-card .text-emerald-900 {
+  color: #d9f4e6;
+}
+
+.dark .tree-card .text-emerald-800,
+.dark .tree-card .text-emerald-700,
+.dark .tree-card .text-emerald-700\/70 {
+  color: #b6e3cb;
+}
+
+.dark .tree-card .bg-emerald-50 {
+  background-color: rgba(17, 37, 29, 0.9);
+}
+
+.dark .tree-card .border-emerald-100,
+.dark .tree-card .border-emerald-200,
+.dark .tree-card .border-emerald-300 {
+  border-color: rgba(124, 196, 157, 0.35);
+}
+
+.dark .tree-card .bg-emerald-600 {
+  background-color: #2f7d4d;
+}
+
+.dark .tree-card .text-white {
+  color: #ecfff5;
 }
 
 .font-display {

@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { Person, TreePerson } from "@/types/person";
 
 interface TreeNodeProps {
@@ -34,7 +35,12 @@ export default function TreeNode({
   const hasChildren = node.children.length > 0;
   const hasMultipleChildren = node.children.length > 1;
   const [previewOpen, setPreviewOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const spouse = node.spouseId ? getPersonById(node.spouseId) : undefined;
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   return (
     <div className="tree-node">
@@ -122,31 +128,34 @@ export default function TreeNode({
         </div>
       )}
 
-      {previewOpen && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/70 p-4"
-          onClick={() => setPreviewOpen(false)}
-        >
+      {previewOpen &&
+        mounted &&
+        createPortal(
           <div
-            className="relative max-h-[80vh] w-[80vw] max-w-3xl"
-            onClick={(e) => e.stopPropagation()}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/70 p-4"
+            onClick={() => setPreviewOpen(false)}
           >
-            <button
-              type="button"
-              onClick={() => setPreviewOpen(false)}
-              className="absolute -top-10 right-0 rounded-sm border border-white/40 px-3 py-1 text-xs font-semibold text-white hover:bg-white/10"
+            <div
+              className="relative max-h-[80vh] w-[80vw] max-w-3xl"
+              onClick={(e) => e.stopPropagation()}
             >
-              Yopish
-            </button>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={node.photoUrl}
-              alt={node.fullName}
-              className="max-h-[80vh] w-full rounded-md object-contain shadow-2xl"
-            />
-          </div>
-        </div>
-      )}
+              <button
+                type="button"
+                onClick={() => setPreviewOpen(false)}
+                className="absolute -top-10 right-0 rounded-sm border border-white/40 px-3 py-1 text-xs font-semibold text-white hover:bg-white/10"
+              >
+                Yopish
+              </button>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={node.photoUrl}
+                alt={node.fullName}
+                className="max-h-[80vh] w-full rounded-md object-contain shadow-2xl"
+              />
+            </div>
+          </div>,
+          document.body
+        )}
     </div>
   );
 }

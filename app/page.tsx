@@ -483,7 +483,7 @@ export default function Page() {
     savePersons(cleaned);
     if (deletedIds.size > 0) {
       const nextLinks = links.filter(
-        (link) => !deletedIds.has(link.fromId) && !deletedIds.has(link.toId)
+        (link) => !deletedIds.has(link.fromId) && (!link.toId || !deletedIds.has(link.toId))
       );
       saveLinks(nextLinks);
     }
@@ -569,10 +569,10 @@ export default function Page() {
   const linkFreeToParentRef = (
     fromId: string,
     childId: string,
-    parentA?: string,
-    parentB?: string,
     points: Array<{ x: number; y: number }>,
-    fromSide?: "top" | "right" | "bottom" | "left"
+    fromSide?: "top" | "right" | "bottom" | "left",
+    parentA?: string,
+    parentB?: string
   ) => {
     const id = `${fromId}_pref_${Date.now()}`;
     const exists = links.some(
@@ -804,10 +804,10 @@ export default function Page() {
           linkFreeToParentRef(
             connectFromId,
             childId,
-            pointEl.dataset.parentA,
-            pointEl.dataset.parentB,
             drawPath?.points ?? [],
-            connectFromSide ?? undefined
+            connectFromSide ?? undefined,
+            pointEl.dataset.parentA,
+            pointEl.dataset.parentB
           );
           setConnectFromId(null);
           setConnectFromSide(null);
@@ -933,7 +933,7 @@ export default function Page() {
         totalCount={persons.length}
       />
       <main className="mx-auto w-full max-w-[1920px] px-6 pb-16">
-        <section className="mt-8 rounded-lg bg-white p-6 shadow-sm ring-1 ring-emerald-100">
+        <section className="canvas-shell mt-8 rounded-lg bg-white p-6 shadow-sm ring-1 ring-emerald-100">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-500">
               Ish maydoni
@@ -983,13 +983,13 @@ export default function Page() {
             <div>
               <div
                 ref={canvasRef}
-                className={`relative min-h-[900px] w-full overflow-auto rounded-md border border-emerald-300 ${
+                className={`canvas-area relative min-h-[900px] w-full overflow-auto rounded-md border border-emerald-300 ${
                   panning ? "cursor-grabbing" : "cursor-grab"
                 }`}
                 style={{
-                  backgroundColor: "rgba(255,255,255,0.96)",
+                  backgroundColor: "var(--canvas-bg)",
                   backgroundImage:
-                    "linear-gradient(rgba(16, 65, 48, 0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(16, 65, 48, 0.08) 1px, transparent 1px), linear-gradient(rgba(16, 65, 48, 0.18) 1px, transparent 1px), linear-gradient(90deg, rgba(16, 65, 48, 0.18) 1px, transparent 1px)",
+                    "linear-gradient(var(--canvas-grid-light) 1px, transparent 1px), linear-gradient(90deg, var(--canvas-grid-light) 1px, transparent 1px), linear-gradient(var(--canvas-grid-strong) 1px, transparent 1px), linear-gradient(90deg, var(--canvas-grid-strong) 1px, transparent 1px)",
                   backgroundSize: "24px 24px, 24px 24px, 120px 120px, 120px 120px",
                   backgroundPosition: "0 0, 0 0, 0 0, 0 0",
                   backgroundAttachment: "local",

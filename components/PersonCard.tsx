@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { Person } from "@/types/person";
 
 interface PersonCardProps {
@@ -40,6 +41,11 @@ export default function PersonCard({
   onDelete,
 }: PersonCardProps) {
   const [previewOpen, setPreviewOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   return (
     <div
@@ -148,31 +154,34 @@ export default function PersonCard({
         </button>
       </div>
 
-      {previewOpen && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/70 p-4"
-          onClick={() => setPreviewOpen(false)}
-        >
+      {previewOpen &&
+        mounted &&
+        createPortal(
           <div
-            className="relative max-h-[80vh] w-[80vw] max-w-3xl"
-            onClick={(e) => e.stopPropagation()}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/70 p-4"
+            onClick={() => setPreviewOpen(false)}
           >
-            <button
-              type="button"
-              onClick={() => setPreviewOpen(false)}
-              className="absolute -top-10 right-0 rounded-sm border border-white/40 px-3 py-1 text-xs font-semibold text-white hover:bg-white/10"
+            <div
+              className="relative max-h-[80vh] w-[80vw] max-w-3xl"
+              onClick={(e) => e.stopPropagation()}
             >
-              Yopish
-            </button>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={person.photoUrl}
-              alt={person.fullName}
-              className="max-h-[80vh] w-full rounded-md object-contain shadow-2xl"
-            />
-          </div>
-        </div>
-      )}
+              <button
+                type="button"
+                onClick={() => setPreviewOpen(false)}
+                className="absolute -top-10 right-0 rounded-sm border border-white/40 px-3 py-1 text-xs font-semibold text-white hover:bg-white/10"
+              >
+                Yopish
+              </button>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={person.photoUrl}
+                alt={person.fullName}
+                className="max-h-[80vh] w-full rounded-md object-contain shadow-2xl"
+              />
+            </div>
+          </div>,
+          document.body
+        )}
     </div>
   );
 }
