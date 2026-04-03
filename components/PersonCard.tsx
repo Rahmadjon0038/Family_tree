@@ -6,10 +6,13 @@ import { Person } from "@/types/person";
 interface PersonCardProps {
   person: Person;
   spouseName?: string;
-  tool: "move" | "connect";
-  onCardClick: (person: Person) => void;
   onPointerDown: (event: React.PointerEvent<HTMLDivElement>, person: Person) => void;
-  onAddChild: (parentId: string) => void;
+  onHandlePointerDown: (event: React.PointerEvent<HTMLButtonElement>, person: Person) => void;
+  onHandleClick: (
+    event: React.MouseEvent<HTMLButtonElement>,
+    person: Person,
+    side: "top" | "right" | "bottom" | "left"
+  ) => void;
   onEdit: (person: Person) => void;
   onDelete: (personId: string) => void;
 }
@@ -24,16 +27,15 @@ function getInitials(name: string) {
 function formatGender(gender: string) {
   if (gender === "male") return "Erkak";
   if (gender === "female") return "Ayol";
-  return "Boshqa";
+  return "Erkak";
 }
 
 export default function PersonCard({
   person,
   spouseName,
-  tool,
-  onCardClick,
   onPointerDown,
-  onAddChild,
+  onHandlePointerDown,
+  onHandleClick,
   onEdit,
   onDelete,
 }: PersonCardProps) {
@@ -42,10 +44,45 @@ export default function PersonCard({
   return (
     <div
       data-person-id={person.id}
-      className={`tree-card ${tool === "connect" ? "cursor-crosshair" : "cursor-move"}`}
-      onClick={() => onCardClick(person)}
+      className="tree-card cursor-move"
       onPointerDown={(event) => onPointerDown(event, person)}
     >
+      <button
+        type="button"
+        data-line-handle="top"
+        data-person-id={person.id}
+        onPointerDown={(event) => onHandlePointerDown(event, person)}
+        onClick={(event) => onHandleClick(event, person, "top")}
+        className="absolute -top-2 left-1/2 h-3 w-3 -translate-x-1/2 cursor-crosshair rounded-full border border-emerald-900 bg-emerald-100 shadow-sm"
+        aria-label="Yuqori bog'lash nuqtasi"
+      />
+      <button
+        type="button"
+        data-line-handle="right"
+        data-person-id={person.id}
+        onPointerDown={(event) => onHandlePointerDown(event, person)}
+        onClick={(event) => onHandleClick(event, person, "right")}
+        className="absolute right-[-6px] top-1/2 h-3 w-3 -translate-y-1/2 cursor-crosshair rounded-full border border-emerald-900 bg-emerald-100 shadow-sm"
+        aria-label="O'ng bog'lash nuqtasi"
+      />
+      <button
+        type="button"
+        data-line-handle="bottom"
+        data-person-id={person.id}
+        onPointerDown={(event) => onHandlePointerDown(event, person)}
+        onClick={(event) => onHandleClick(event, person, "bottom")}
+        className="absolute -bottom-2 left-1/2 h-3 w-3 -translate-x-1/2 cursor-crosshair rounded-full border border-emerald-900 bg-emerald-100 shadow-sm"
+        aria-label="Pastki bog'lash nuqtasi"
+      />
+      <button
+        type="button"
+        data-line-handle="left"
+        data-person-id={person.id}
+        onPointerDown={(event) => onHandlePointerDown(event, person)}
+        onClick={(event) => onHandleClick(event, person, "left")}
+        className="absolute left-[-6px] top-1/2 h-3 w-3 -translate-y-1/2 cursor-crosshair rounded-full border border-emerald-900 bg-emerald-100 shadow-sm"
+        aria-label="Chap bog'lash nuqtasi"
+      />
       <div className="flex items-center gap-3">
         {person.photoUrl ? (
           <button
@@ -64,7 +101,7 @@ export default function PersonCard({
               className="h-14 w-14 rounded-md object-cover transition duration-200 group-hover:scale-105"
             />
             <span className="absolute inset-0 flex items-center justify-center bg-emerald-900/40 text-[10px] font-semibold uppercase tracking-wide text-white opacity-0 transition group-hover:opacity-100">
-              View
+              Ko'rish
             </span>
           </button>
         ) : (
@@ -73,14 +110,14 @@ export default function PersonCard({
           </div>
         )}
         <div>
-          <p className="text-base font-semibold text-slate-900">{person.fullName}</p>
-          <p className="text-xs text-slate-500">{formatGender(person.gender)}</p>
-          <p className="text-xs text-slate-400">
+          <p className="text-base font-semibold text-emerald-900">{person.fullName}</p>
+          <p className="text-xs font-semibold text-emerald-700">{formatGender(person.gender)}</p>
+          <p className="text-xs text-emerald-700/70">
             {person.birthDate ? `Tug'ilgan: ${person.birthDate}` : "Tug'ilgan sana yo'q"}
           </p>
         </div>
       </div>
-      {person.note && <p className="mt-3 text-xs text-emerald-700/80">{person.note}</p>}
+      {person.note && <p className="mt-3 text-xs font-medium text-emerald-800">{person.note}</p>}
       {spouseName && (
         <div className="mt-3 rounded-md border border-emerald-100 bg-emerald-50 px-3 py-2 text-xs text-emerald-800">
           <p className="font-semibold">Turmush o'rtoq</p>
@@ -98,7 +135,7 @@ export default function PersonCard({
           }}
           className="rounded-sm border border-emerald-200 px-3 py-1 text-xs font-semibold text-emerald-700 hover:border-emerald-300"
         >
-          Edit
+          Tahrirlash
         </button>
         <button
           onClick={(event) => {
@@ -107,16 +144,7 @@ export default function PersonCard({
           }}
           className="rounded-sm border border-rose-200 px-3 py-1 text-xs font-semibold text-rose-600 hover:border-rose-300"
         >
-          Delete
-        </button>
-        <button
-          onClick={(event) => {
-            event.stopPropagation();
-            onAddChild(person.id);
-          }}
-          className="rounded-sm bg-emerald-600 px-3 py-1 text-xs font-semibold text-white hover:bg-emerald-700"
-        >
-          Farzand qo'shish
+          O'chirish
         </button>
       </div>
 
@@ -125,7 +153,10 @@ export default function PersonCard({
           className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/70 p-4"
           onClick={() => setPreviewOpen(false)}
         >
-          <div className="relative max-h-[85vh] w-full max-w-3xl" onClick={(e) => e.stopPropagation()}>
+          <div
+            className="relative max-h-[80vh] w-[80vw] max-w-3xl"
+            onClick={(e) => e.stopPropagation()}
+          >
             <button
               type="button"
               onClick={() => setPreviewOpen(false)}
@@ -137,7 +168,7 @@ export default function PersonCard({
             <img
               src={person.photoUrl}
               alt={person.fullName}
-              className="max-h-[85vh] w-full rounded-md object-contain shadow-2xl"
+              className="max-h-[80vh] w-full rounded-md object-contain shadow-2xl"
             />
           </div>
         </div>

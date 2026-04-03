@@ -22,7 +22,6 @@ interface PersonFormModalProps {
 const genders: { label: string; value: Gender }[] = [
   { label: "Erkak", value: "male" },
   { label: "Ayol", value: "female" },
-  { label: "Boshqa", value: "other" },
 ];
 
 export default function PersonFormModal({
@@ -86,8 +85,14 @@ export default function PersonFormModal({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 px-4 py-10">
-      <div className="w-full max-w-lg rounded-lg bg-white p-6 shadow-xl">
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 px-4 py-10"
+      onClick={onClose}
+    >
+      <div
+        className="w-full max-w-lg rounded-lg bg-white p-6 shadow-xl"
+        onClick={(event) => event.stopPropagation()}
+      >
         <div className="flex items-center justify-between">
           <h2 className="font-display text-xl font-semibold text-slate-900">{title}</h2>
           <button
@@ -113,7 +118,7 @@ export default function PersonFormModal({
 
           <div>
             <label className="text-sm font-semibold text-slate-700">Jins</label>
-            <div className="mt-2 grid grid-cols-3 gap-2">
+            <div className="mt-2 grid grid-cols-2 gap-2">
               {genders.map((item) => (
                 <button
                   type="button"
@@ -135,12 +140,15 @@ export default function PersonFormModal({
           </div>
 
           <div>
-            <label className="text-sm font-semibold text-slate-700">Tug'ilgan sana</label>
+            <label className="text-sm font-semibold text-slate-700">
+              Tug'ilgan sana (ixtiyoriy)
+            </label>
             <input
-              type="date"
+              type="text"
               value={birthDate}
               onChange={(event) => setBirthDate(event.target.value)}
               className="mt-2 w-full rounded-md border border-emerald-200 px-4 py-2 text-sm focus:border-emerald-400 focus:outline-none"
+              placeholder="Masalan: 12.05.1998 yoki 1998-05-12"
             />
             {hint && <p className="mt-1 text-xs text-slate-400">{hint}</p>}
           </div>

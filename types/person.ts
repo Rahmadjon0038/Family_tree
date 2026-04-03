@@ -1,4 +1,4 @@
-export type Gender = "male" | "female" | "other";
+export type Gender = "male" | "female";
 
 export interface Person {
   id: string;
@@ -9,6 +9,7 @@ export interface Person {
   note?: string;
   parentId: string | null;
   spouseId?: string | null;
+  spouseSide?: "top" | "right" | "bottom" | "left" | null;
   secondParentId?: string | null;
   x?: number;
   y?: number;

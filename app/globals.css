@@ -1,15 +1,23 @@
 @import "tailwindcss";
 
 :root {
-  --tree-line: #5aa373;
-  --tree-leaf: #cfead9;
-  --tree-bark: #4b7f59;
+  --tree-line: #0f2f24;
+  --tree-leaf: #d4e7dd;
+  --tree-bark: #0a241b;
+  --tree-border: rgba(15, 47, 36, 0.45);
+  --tree-shadow: rgba(6, 18, 14, 0.45);
+  --card-bg: #ffffff;
+  --card-title: #0f2f24;
+  --card-muted: #4b6b60;
 }
 
 body {
   font-family: var(--font-body), ui-sans-serif, system-ui;
-  background-color: #f3fbf6;
-  background-image: radial-gradient(circle at 1px 1px, rgba(74, 124, 89, 0.08) 1px, transparent 0);
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+  background-color: #f1f6f4;
+  background-image: radial-gradient(circle at 1px 1px, rgba(10, 36, 27, 0.14) 1px, transparent 0);
   background-size: 20px 20px;
 }
 
@@ -36,11 +44,11 @@ body {
 .tree-card {
   width: 260px;
   border-radius: 8px;
-  border: 1px solid rgba(90, 163, 115, 0.35);
-  background: #ffffff;
+  border: 1px solid var(--tree-border);
+  background: var(--card-bg);
   padding: 16px;
   position: relative;
-  box-shadow: 0 18px 30px -28px rgba(23, 61, 40, 0.35);
+  box-shadow: 0 18px 30px -28px var(--tree-shadow);
 }
 
 .tree-children {

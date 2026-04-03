@@ -68,16 +68,16 @@ export function getDemoPersons(): Person[] {
   ];
 }
 
-export function loadPersons(): Person[] {
+export function loadPersons(): Person[] | null {
   if (typeof window === "undefined") return [];
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY);
-    if (!raw) return [];
+    if (!raw) return null;
     const parsed = JSON.parse(raw);
-    if (!Array.isArray(parsed)) return [];
+    if (!Array.isArray(parsed)) return null;
     return parsed as Person[];
   } catch {
-    return [];
+    return null;
   }
 }
 

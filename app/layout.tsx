@@ -12,7 +12,7 @@ const body = Manrope({
 });
 
 export const metadata = {
-  title: "Oila Shajarasi | Family Tree",
+  title: "Oila Shajarasi",
   description: "Local storage asosida oila shajarasi boshqaruvi.",
 };
 
